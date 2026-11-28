@@ -47,6 +47,12 @@ const contracts = [
     network: 'optimism',
     address: '0x0D5550d52428E7e3175bfc9550207e4ad3859b17',
   },
+  {
+    prod: 28068108,
+    name: 'Proxy',
+    network: 'pulsechain',
+    address: '0x232d1CcF588F1afCf215826aFc2E7407946b9086',
+  },
 ];
 
 module.exports = contracts;
